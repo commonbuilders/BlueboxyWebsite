@@ -20,7 +20,7 @@ export default function Hero() {
                 <span className="text-primary">(while still being the thoughtful partner she needs)</span>
               </h1>
               <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
-                BlueBoxy is the assistant that handles the work of sending consistent thoughtful messages, planning dates, and reminding you of the important things — so you can be the partner she's looking for without the mental load.
+                Your pocket wingman for real relationships.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
                 <Button 
