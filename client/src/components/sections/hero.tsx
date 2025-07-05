@@ -16,8 +16,7 @@ export default function Hero() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-4xl lg:text-5xl font-bold text-foreground leading-tight mb-6">
-                Finally stop carrying the mental load of remembering everything{" "}
-                <span className="text-primary">(while still being the thoughtful partner she needs)</span>
+                Love better. Think less.
               </h1>
               <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
                 Your pocket wingman for real relationships.
