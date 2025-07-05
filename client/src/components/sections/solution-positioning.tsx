@@ -48,7 +48,7 @@ export default function SolutionPositioning() {
           </div>
           <div className="text-center mt-12">
             <p className="text-2xl font-semibold text-primary bg-card dark:bg-card inline-block px-8 py-4 rounded-xl shadow-lg">
-              We handle the mental logistics. All you have to do is copy and paste.
+              We handle the mental load, so you can protect your peace and relationship.
             </p>
           </div>
         </div>
