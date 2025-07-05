@@ -20,7 +20,7 @@ export default function Benefits() {
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-foreground text-center mb-12">
-            Reclaim your mental energy (and your relationship)
+            Because love shouldn't be another to-do.
           </h2>
           <div className="grid lg:grid-cols-2 gap-12">
             <div className="bg-blue-50 dark:bg-blue-900/20 p-8 rounded-xl">
