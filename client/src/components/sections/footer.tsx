@@ -2,7 +2,7 @@ import { Heart, Lock, MessageCircle } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-white py-12">
+    <footer className="bg-gray-900 dark:bg-gray-950 text-white py-12">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="flex items-center justify-center space-x-2 mb-8">
@@ -22,7 +22,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="text-gray-400 text-sm">
-            <p>© 2025 Anonymous Builder LLC. All rights reserved.</p>
+            <p>&copy; 2024 BlueBoxy. All rights reserved.</p>
           </div>
         </div>
       </div>

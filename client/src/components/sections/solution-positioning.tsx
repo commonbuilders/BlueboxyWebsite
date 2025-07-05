@@ -18,14 +18,14 @@ export default function SolutionPositioning() {
   ];
 
   return (
-    <section className="py-20 bg-muted">
+    <section className="py-20 bg-muted dark:bg-muted">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-foreground text-center mb-12">
             Your relationship command center (so your brain can actually relax)
           </h2>
           <div className="grid lg:grid-cols-2 gap-12">
-            <div className="bg-white p-8 rounded-xl shadow-lg">
+            <div className="bg-card dark:bg-card p-8 rounded-xl shadow-lg">
               <h3 className="text-xl font-bold text-red-600 mb-6">The old way:</h3>
               <ul className="space-y-4">
                 {oldWayItems.map((item, index) => (
@@ -49,7 +49,7 @@ export default function SolutionPositioning() {
             </div>
           </div>
           <div className="text-center mt-12">
-            <p className="text-2xl font-semibold text-primary bg-white inline-block px-8 py-4 rounded-xl shadow-lg">
+            <p className="text-2xl font-semibold text-primary bg-card dark:bg-card inline-block px-8 py-4 rounded-xl shadow-lg">
               We handle the mental logistics. All you have to do is copy and paste.
             </p>
           </div>

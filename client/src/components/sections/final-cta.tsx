@@ -28,8 +28,6 @@ export default function FinalCTA() {
               className="h-12 cursor-pointer hover:opacity-80 transition-opacity"
             />
           </div>
-          
-          
         </div>
       </div>
     </section>

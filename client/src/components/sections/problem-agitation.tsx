@@ -7,14 +7,14 @@ export default function ProblemAgitation() {
   ];
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-card dark:bg-card">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-foreground mb-12">Sound familiar?</h2>
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             {problems.map((problem, index) => (
-              <div key={index} className="bg-red-50 p-6 rounded-xl border-l-4 border-red-400">
-                <p className="text-lg text-red-700 font-medium">"{problem}"</p>
+              <div key={index} className="bg-red-50 dark:bg-red-900/20 p-6 rounded-xl border-l-4 border-red-400">
+                <p className="text-lg text-red-700 dark:text-red-400 font-medium">"{problem}"</p>
               </div>
             ))}
           </div>

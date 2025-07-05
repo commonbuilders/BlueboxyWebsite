@@ -15,14 +15,14 @@ export default function Pricing() {
   ];
 
   return (
-    <section id="pricing" className="py-20 bg-muted">
+    <section id="pricing" className="py-20 bg-muted dark:bg-muted">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-foreground text-center mb-12">
             Less than your Netflix subscription, infinitely more valuable
           </h2>
           <div className="grid lg:grid-cols-2 gap-8">
-            <div className="bg-white p-8 rounded-xl shadow-lg border-2 border-gray-200">
+            <div className="bg-card dark:bg-card p-8 rounded-xl shadow-lg border-2 border-border">
               <h3 className="text-2xl font-bold text-foreground mb-4">Free Trial</h3>
               <ul className="space-y-3 mb-6">
                 {freeTrialFeatures.map((feature, index) => (
@@ -36,7 +36,7 @@ export default function Pricing() {
                 Start Free Trial
               </Button>
             </div>
-            <div className="bg-white p-8 rounded-xl shadow-lg border-2 border-primary">
+            <div className="bg-card dark:bg-card p-8 rounded-xl shadow-lg border-2 border-primary">
               <h3 className="text-2xl font-bold text-primary mb-4">Premium</h3>
               <div className="mb-4">
                 <span className="text-3xl font-bold text-foreground">$6</span>
