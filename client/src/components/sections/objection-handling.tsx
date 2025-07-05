@@ -13,9 +13,7 @@ export default function ObjectionHandling() {
             <p className="text-lg text-muted-foreground mb-6">
               BlueBoxy is just another tool that helps you perform better in an important area of your life.
             </p>
-            <p className="text-xl font-semibold text-primary">
-              The thoughtfulness is still yours — we just eliminate the mental logistics that drain your energy.
-            </p>
+            <p className="text-xl font-semibold text-primary">The thoughtfulness is still yours — we just eliminate the mental work that drains your energy.</p>
           </div>
         </div>
       </div>
