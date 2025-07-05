@@ -19,9 +19,7 @@ export default function ProblemAgitation() {
             ))}
           </div>
           <div className="max-w-3xl mx-auto space-y-6 text-lg text-muted-foreground">
-            <p>
-              You love her. You want to show it. But you're already juggling between work deadlines, finances, and life responsibilities. Adding "relationship manager" to your mental load is burning you out.
-            </p>
+            <p>You love her. You want to show it.</p>
             <p>
               Here's what happens: The more you try to remember, the more you forget. The more you forget, the more she feels neglected. It's a losing game.
             </p>
