@@ -33,9 +33,7 @@ export default function Features() {
     <section className="py-20 bg-muted dark:bg-muted">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-foreground text-center mb-12">
-            Everything automated so you can be spontaneous
-          </h2>
+          <h2 className="text-3xl font-bold text-foreground text-center mb-12">Everything automated so you can be 'You'</h2>
           <div className="grid lg:grid-cols-2 gap-8">
             {features.slice(0, 4).map((feature, index) => (
               <div key={index} className="bg-card dark:bg-card p-8 rounded-xl shadow-lg">
