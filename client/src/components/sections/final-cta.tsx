@@ -29,14 +29,7 @@ export default function FinalCTA() {
             />
           </div>
           
-          <div className="mt-8">
-            <p className="text-sm opacity-75 mb-4">Scan to download on your phone</p>
-            <div className="bg-white p-4 rounded-lg inline-block">
-              <div className="w-32 h-32 bg-gray-200 flex items-center justify-center text-gray-500 text-sm rounded">
-                QR Code
-              </div>
-            </div>
-          </div>
+          
         </div>
       </div>
     </section>
