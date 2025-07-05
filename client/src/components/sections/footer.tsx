@@ -22,7 +22,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="text-gray-400 text-sm">
-            <p>&copy; 2024 BlueBoxy. All rights reserved.</p>
+            <p>© 2025 Anonymous Builder LLC. All rights reserved.</p>
           </div>
         </div>
       </div>
