@@ -18,9 +18,7 @@ export default function Hero() {
               <h1 className="text-4xl lg:text-5xl font-bold text-foreground leading-tight mb-6">
                 Love better. Think less.
               </h1>
-              <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
-                Your pocket wingman for real relationships.
-              </p>
+              <p className="text-xl text-muted-foreground mb-8 leading-relaxed">Your pocket wingman for real relationships</p>
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
                 <Button 
                   onClick={() => scrollToSection('pricing')}
