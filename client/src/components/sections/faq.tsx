@@ -33,7 +33,7 @@ export default function FAQ() {
   ];
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-background dark:bg-background">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-foreground text-center mb-12">
@@ -42,8 +42,8 @@ export default function FAQ() {
           <div className="space-y-6">
             {faqs.map((faq, index) => (
               <Collapsible key={index} open={openItems.includes(index)} onOpenChange={() => toggleItem(index)}>
-                <div className="bg-gray-50 rounded-xl">
-                  <CollapsibleTrigger className="w-full p-6 text-left font-medium text-foreground hover:bg-gray-100 transition-colors flex items-center justify-between">
+                <div className="bg-muted dark:bg-muted rounded-xl">
+                  <CollapsibleTrigger className="w-full p-6 text-left font-medium text-foreground hover:bg-muted/80 dark:hover:bg-muted/80 transition-colors flex items-center justify-between">
                     <span>{faq.question}</span>
                     <ChevronDown 
                       className={`transform transition-transform ${openItems.includes(index) ? 'rotate-180' : ''}`}

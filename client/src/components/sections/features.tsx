@@ -30,7 +30,7 @@ export default function Features() {
   ];
 
   return (
-    <section className="py-20 bg-muted">
+    <section className="py-20 bg-muted dark:bg-muted">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-foreground text-center mb-12">
@@ -38,7 +38,7 @@ export default function Features() {
           </h2>
           <div className="grid lg:grid-cols-2 gap-8">
             {features.slice(0, 4).map((feature, index) => (
-              <div key={index} className="bg-white p-8 rounded-xl shadow-lg">
+              <div key={index} className="bg-card dark:bg-card p-8 rounded-xl shadow-lg">
                 <div className="flex items-center mb-4">
                   <feature.icon className="text-primary mr-4" size={24} />
                   <h3 className="text-xl font-bold text-foreground">{feature.title}</h3>
@@ -46,7 +46,7 @@ export default function Features() {
                 <p className="text-muted-foreground">{feature.description}</p>
               </div>
             ))}
-            <div className="bg-white p-8 rounded-xl shadow-lg lg:col-span-2">
+            <div className="bg-card dark:bg-card p-8 rounded-xl shadow-lg lg:col-span-2">
               <div className="flex items-center mb-4">
                 <Bell className="text-primary mr-4" size={24} />
                 <h3 className="text-xl font-bold text-foreground">{features[4].title}</h3>

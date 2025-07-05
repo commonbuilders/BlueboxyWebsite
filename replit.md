@@ -90,7 +90,8 @@ BlueBoxy is a full-stack web application designed to help men manage relationshi
 
 ## Changelog
 
-- July 05, 2025. Initial setup
+- July 05, 2025: Initial setup with complete BlueBoxy marketing website
+- July 05, 2025: Implemented dark mode theme provider and updated all sections for dark theme compatibility
 
 ## User Preferences
 
