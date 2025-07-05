@@ -21,9 +21,7 @@ export default function SolutionPositioning() {
     <section className="py-20 bg-muted dark:bg-muted">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-foreground text-center mb-12">
-            Your relationship command center (so your brain can actually relax)
-          </h2>
+          <h2 className="text-3xl font-bold text-foreground text-center mb-12">From 'he never' to 'he always!'</h2>
           <div className="grid lg:grid-cols-2 gap-12">
             <div className="bg-card dark:bg-card p-8 rounded-xl shadow-lg">
               <h3 className="text-xl font-bold text-red-600 mb-6">The old way:</h3>
