@@ -28,9 +28,7 @@ export default function SocialProof() {
     <section className="py-20 bg-muted dark:bg-muted">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-foreground text-center mb-12">
-            Join thousands of men who stopped hearing "you never..."
-          </h2>
+          <h2 className="text-3xl font-bold text-foreground text-center mb-12">Join thousands of men who became her favorite notification</h2>
           <div className="grid lg:grid-cols-3 gap-8">
             {testimonials.map((testimonial, index) => (
               <div key={index} className="bg-card dark:bg-card p-8 rounded-xl shadow-lg">
