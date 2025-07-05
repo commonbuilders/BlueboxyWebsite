@@ -25,7 +25,7 @@ export default function Hero() {
                   className="bg-primary text-white px-8 py-4 text-lg hover:bg-primary/90"
                   size="lg"
                 >
-                  Start Your Free Trial
+                  Become Unforgettable
                 </Button>
                 <div className="flex items-center space-x-4">
                   <div className="flex space-x-2">
