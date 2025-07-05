@@ -9,7 +9,7 @@ export default function Features() {
     },
     {
       icon: Clock,
-      title: "Perfect Timing Algorithm",
+      title: "Perfect Timing",
       description: "No more \"when should I text?\" or \"is now a good time?\" BlueBoxy knows when she needs support based on her patterns."
     },
     {
