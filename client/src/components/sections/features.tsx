@@ -35,9 +35,7 @@ export default function Features() {
         <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-stone-100 mb-4 font-geist">
           Everything automated so you can be 'You'
         </h2>
-        <p className="text-lg text-stone-300 max-w-2xl mx-auto font-geist">
-          Stop overthinking relationship management. Let AI handle the details while you focus on loving her.
-        </p>
+        
       </div>
       
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
