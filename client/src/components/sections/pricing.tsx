@@ -20,9 +20,7 @@ export default function Pricing() {
         <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-stone-100 mb-4 font-geist">
           Less than your Netflix subscription, infinitely more valuable
         </h2>
-        <p className="text-lg text-stone-300 max-w-2xl mx-auto font-geist">
-          One forgotten anniversary dinner costs more than a full year of BlueBoxy
-        </p>
+        
       </div>
       
       <div className="grid lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
