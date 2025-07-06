@@ -19,13 +19,7 @@ export default function Header() {
             <span className="font-geist">BlueBoxy</span>
           </a>
           
-          {/* Nav */}
-          <nav className="hidden md:flex items-center space-x-8">
-            <a href="#home" className="text-sm font-medium transition-colors font-geist hover:text-stone-100 text-stone-200">Home</a>
-            <a href="#features" className="text-sm font-medium transition-colors font-geist hover:text-stone-100 text-stone-200">Features</a>
-            <a href="#pricing" className="text-sm font-medium transition-colors font-geist hover:text-stone-100 text-stone-200">Pricing</a>
-            <a href="#about" className="text-sm font-medium transition-colors font-geist hover:text-stone-100 text-stone-200">About</a>
-          </nav>
+          
           
           {/* Right */}
           <div className="flex items-center space-x-3">
