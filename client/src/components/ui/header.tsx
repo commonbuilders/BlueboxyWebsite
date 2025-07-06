@@ -23,7 +23,7 @@ export default function Header() {
             onClick={() => scrollToSection('pricing')}
             className="bg-primary text-white hover:bg-primary/90"
           >
-            Start Your Free Trial
+            Become Unforgettable
           </Button>
         </div>
       </div>
