@@ -4,7 +4,6 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/components/theme-provider";
-import ShaderBackground from "@/components/ui/shader-background";
 import Home from "@/pages/home";
 import NotFound from "@/pages/not-found";
 
@@ -22,7 +21,6 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <ThemeProvider defaultTheme="dark" storageKey="blueboxy-theme">
         <TooltipProvider>
-          <ShaderBackground />
           <Toaster />
           <Router />
         </TooltipProvider>
