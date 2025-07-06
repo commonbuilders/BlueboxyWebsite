@@ -119,10 +119,8 @@ export default function Hero() {
       <div className="absolute inset-0">
         <canvas ref={canvasRef} className="w-full h-full" />
       </div>
-      
       {/* Dark overlay for better text readability */}
       <div className="absolute inset-0 bg-gray-900/40"></div>
-      
       {/* Hero Content */}
       <div className="relative z-20 flex items-center justify-center min-h-screen px-6">
         <div className="max-w-5xl mx-auto text-center">
@@ -139,9 +137,8 @@ export default function Hero() {
           </h1>
           
           {/* Subheading */}
-          <p className="md:text-2xl max-w-3xl leading-relaxed text-xl text-gray-300 mr-auto mb-12 ml-auto font-geist">
-            Your pocket wingman for real relationships. Transform your love life with AI-powered assistance that helps you be the partner she deserves.
-          </p>
+          <p className="md:text-2xl max-w-3xl leading-relaxed text-xl text-gray-300 mr-auto mb-12 ml-auto font-geist">Your pocket wingman for real relationships. 
+          The AI-powered relationship assistant for men</p>
           
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
@@ -193,7 +190,6 @@ export default function Hero() {
           </div>
         </div>
       </div>
-      
       {/* Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20">
         <div className="flex flex-col items-center text-gray-400">
