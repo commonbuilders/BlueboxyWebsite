@@ -20,7 +20,7 @@ export default function Hero() {
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight leading-none text-stone-100">
             <span className="block font-light font-geist">Love better.</span>
             <span className="block font-light text-blue-200 font-geist">Think less.</span>
-            <span className="block text-2xl sm:text-3xl lg:text-4xl mt-2 font-geist font-light text-stone-200">Revolution</span>
+            
           </h1>
           <p className="mt-6 text-lg max-w-xl font-geist text-stone-200">
             Your pocket wingman for real relationships. Transform your love life with AI-powered assistance that helps you be the partner she deserves.
