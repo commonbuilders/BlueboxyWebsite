@@ -17,9 +17,7 @@ export default function Hero() {
             <span className="block font-light font-geist">Love better.</span>
             <span className="block font-light text-blue-200 font-geist">Think less.</span>
           </h1>
-          <p className="mt-6 text-lg max-w-xl font-geist text-stone-200">
-            Your pocket wingman for real relationships. Transform your love life with AI-powered assistance that helps you be the partner she deserves.
-          </p>
+          <p className="mt-6 text-lg max-w-xl font-geist text-stone-200">Your pocket wingman for real relationships. The AI-powered relationship assistant for men.</p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
             <Button 
               onClick={() => scrollToSection('pricing')}
