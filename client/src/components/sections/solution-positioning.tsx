@@ -23,9 +23,7 @@ export default function SolutionPositioning() {
         <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-stone-100 mb-4 font-geist">
           From 'he never' to 'he always!'
         </h2>
-        <p className="text-lg text-stone-300 max-w-2xl mx-auto font-geist">
-          Transform how you show up in your relationship
-        </p>
+        
       </div>
       
       <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
