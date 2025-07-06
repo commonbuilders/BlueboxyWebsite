@@ -124,11 +124,7 @@ export default function Hero() {
       {/* Hero Content */}
       <div className="relative z-20 flex items-center justify-center min-h-screen px-6">
         <div className="max-w-5xl mx-auto text-center">
-          {/* Badge */}
-          <div className="inline-flex items-center text-xs text-gray-300 bg-gray-800/60 border-gray-700/50 border rounded-full mb-8 pt-1 pr-3 pb-1 pl-3 backdrop-blur-sm">
-            <Zap className="w-3 h-3 mr-2" />
-            AI-Powered Relationship Assistant
-          </div>
+          
           
           {/* Main Heading */}
           <h1 className="md:text-7xl lg:text-8xl leading-tight text-5xl font-bold text-white tracking-tighter mb-6 pt-0 pb-0 font-geist">
