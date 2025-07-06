@@ -21,9 +21,7 @@ export default function Benefits() {
         <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-stone-100 mb-4 font-geist">
           Because love shouldn't be another to-do.
         </h2>
-        <p className="text-lg text-stone-300 max-w-2xl mx-auto font-geist">
-          Free yourself from the mental load and give her the consistency she deserves
-        </p>
+        
       </div>
       
       <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
