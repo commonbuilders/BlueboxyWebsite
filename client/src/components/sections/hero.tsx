@@ -13,10 +13,7 @@ export default function Hero() {
     <section id="home" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
       <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <div className="slide-in-left visible">
-          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full text-sm font-medium mb-6 bg-orange-950 text-orange-300">
-            <Zap className="w-4 h-4" />
-            <span className="font-geist">AI-Powered Assistant</span>
-          </div>
+          
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight leading-none text-stone-100">
             <span className="block font-light font-geist">Love better.</span>
             <span className="block font-light text-blue-200 font-geist">Think less.</span>
