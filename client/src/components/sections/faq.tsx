@@ -38,9 +38,7 @@ export default function FAQ() {
         <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-stone-100 mb-4 font-geist">
           Questions? We've got answers.
         </h2>
-        <p className="text-lg text-stone-300 max-w-2xl mx-auto font-geist">
-          Everything you need to know about BlueBoxy
-        </p>
+        
       </div>
       
       <div className="max-w-4xl mx-auto space-y-6">
