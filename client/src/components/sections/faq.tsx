@@ -33,33 +33,35 @@ export default function FAQ() {
   ];
 
   return (
-    <section className="py-20 bg-background dark:bg-background">
-      <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-foreground text-center mb-12">
-            Questions? We've got answers.
-          </h2>
-          <div className="space-y-6">
-            {faqs.map((faq, index) => (
-              <Collapsible key={index} open={openItems.includes(index)} onOpenChange={() => toggleItem(index)}>
-                <div className="bg-muted dark:bg-muted rounded-xl">
-                  <CollapsibleTrigger className="w-full p-6 text-left font-medium text-foreground hover:bg-muted/80 dark:hover:bg-muted/80 transition-colors flex items-center justify-between">
-                    <span>{faq.question}</span>
-                    <ChevronDown 
-                      className={`transform transition-transform ${openItems.includes(index) ? 'rotate-180' : ''}`}
-                      size={20}
-                    />
-                  </CollapsibleTrigger>
-                  <CollapsibleContent>
-                    <div className="px-6 pb-6 text-muted-foreground">
-                      {faq.answer}
-                    </div>
-                  </CollapsibleContent>
+    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 fade-in visible">
+      <div className="text-center mb-16">
+        <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-stone-100 mb-4 font-geist">
+          Questions? We've got answers.
+        </h2>
+        <p className="text-lg text-stone-300 max-w-2xl mx-auto font-geist">
+          Everything you need to know about BlueBoxy
+        </p>
+      </div>
+      
+      <div className="max-w-4xl mx-auto space-y-6">
+        {faqs.map((faq, index) => (
+          <Collapsible key={index} open={openItems.includes(index)} onOpenChange={() => toggleItem(index)}>
+            <div className="bg-stone-950/50 backdrop-blur-sm rounded-3xl border border-stone-800 hover:border-stone-700 transition-all">
+              <CollapsibleTrigger className="w-full p-6 text-left font-medium text-stone-100 hover:bg-stone-900/50 transition-colors flex items-center justify-between rounded-3xl">
+                <span className="font-geist text-lg">{faq.question}</span>
+                <ChevronDown 
+                  className={`transform transition-transform text-orange-400 ${openItems.includes(index) ? 'rotate-180' : ''}`}
+                  size={20}
+                />
+              </CollapsibleTrigger>
+              <CollapsibleContent>
+                <div className="px-6 pb-6 text-stone-300 font-geist leading-relaxed">
+                  {faq.answer}
                 </div>
-              </Collapsible>
-            ))}
-          </div>
-        </div>
+              </CollapsibleContent>
+            </div>
+          </Collapsible>
+        ))}
       </div>
     </section>
   );

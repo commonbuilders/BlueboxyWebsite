@@ -30,29 +30,26 @@ export default function Features() {
   ];
 
   return (
-    <section className="py-20 bg-muted dark:bg-muted">
-      <div className="container mx-auto px-4">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-foreground text-center mb-12">Everything automated so you can be 'You'</h2>
-          <div className="grid lg:grid-cols-2 gap-8">
-            {features.slice(0, 4).map((feature, index) => (
-              <div key={index} className="bg-card dark:bg-card p-8 rounded-xl shadow-lg">
-                <div className="flex items-center mb-4">
-                  <feature.icon className="text-primary mr-4" size={24} />
-                  <h3 className="text-xl font-bold text-foreground">{feature.title}</h3>
-                </div>
-                <p className="text-muted-foreground">{feature.description}</p>
-              </div>
-            ))}
-            <div className="bg-card dark:bg-card p-8 rounded-xl shadow-lg lg:col-span-2">
-              <div className="flex items-center mb-4">
-                <Bell className="text-primary mr-4" size={24} />
-                <h3 className="text-xl font-bold text-foreground">{features[4].title}</h3>
-              </div>
-              <p className="text-muted-foreground">{features[4].description}</p>
+    <section id="features" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 fade-in visible">
+      <div className="text-center mb-16">
+        <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-stone-100 mb-4 font-geist">
+          Everything automated so you can be 'You'
+        </h2>
+        <p className="text-lg text-stone-300 max-w-2xl mx-auto font-geist">
+          Stop overthinking relationship management. Let AI handle the details while you focus on loving her.
+        </p>
+      </div>
+      
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {features.map((feature, index) => (
+          <div key={index} className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border border-stone-800 hover:border-stone-700 transition-all group hover:scale-105">
+            <div className="w-12 h-12 rounded-2xl flex items-center justify-center mb-6 bg-orange-900/30 border border-orange-800">
+              <feature.icon className="text-orange-400 group-hover:text-orange-300 transition-colors" size={24} />
             </div>
+            <h3 className="text-xl font-bold text-stone-100 mb-4 font-geist">{feature.title}</h3>
+            <p className="text-stone-300 leading-relaxed font-geist">{feature.description}</p>
           </div>
-        </div>
+        ))}
       </div>
     </section>
   );

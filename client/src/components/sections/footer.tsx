@@ -2,27 +2,29 @@ import { Heart, Lock, MessageCircle } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 dark:bg-gray-950 text-white py-12">
-      <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto text-center">
+    <footer className="border-t border-stone-800 py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center">
           <div className="flex items-center justify-center space-x-2 mb-8">
-            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
-              <Heart className="text-white text-lg" fill="currentColor" />
-            </div>
-            <h3 className="text-2xl font-bold">BlueBoxy</h3>
+            <Heart className="w-8 h-8 text-orange-400" fill="currentColor" />
+            <h3 className="text-3xl font-bold text-stone-100 font-geist">BlueBoxy</h3>
           </div>
-          <div className="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-8 mb-8">
-            <div className="flex items-center space-x-2">
-              <Lock className="text-accent" size={20} />
-              <span>Your data is encrypted and never shared</span>
+          
+          <div className="grid md:grid-cols-2 gap-8 mb-12 max-w-2xl mx-auto">
+            <div className="flex items-center justify-center space-x-3 p-4 rounded-2xl bg-stone-950/50 border border-stone-800">
+              <Lock className="text-emerald-400" size={20} />
+              <span className="text-stone-200 font-geist">Your data is encrypted and never shared</span>
             </div>
-            <div className="flex items-center space-x-2">
-              <MessageCircle className="text-accent" size={20} />
-              <span>24/7 support from real humans</span>
+            <div className="flex items-center justify-center space-x-3 p-4 rounded-2xl bg-stone-950/50 border border-stone-800">
+              <MessageCircle className="text-emerald-400" size={20} />
+              <span className="text-stone-200 font-geist">24/7 support from real humans</span>
             </div>
           </div>
-          <div className="text-gray-400 text-sm">
-            <p>© 2025 CommonBuilders LLC. All rights reserved.</p>
+          
+          <div className="border-t border-stone-800 pt-8">
+            <p className="text-stone-400 text-sm font-geist">
+              © 2025 CommonBuilders LLC. All rights reserved.
+            </p>
           </div>
         </div>
       </div>
