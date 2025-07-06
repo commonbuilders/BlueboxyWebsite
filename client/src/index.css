@@ -15,7 +15,7 @@
   --card-foreground: hsl(60, 9.1%, 97.8%);
   --border: hsl(12, 6.5%, 15.1%);
   --input: hsl(12, 6.5%, 15.1%);
-  --primary: hsl(25, 95%, 53%);
+  --primary: hsl(213, 94%, 68%);
   --primary-foreground: hsl(0, 0%, 0%);
   --secondary: hsl(12, 6.5%, 15.1%);
   --secondary-foreground: hsl(60, 9.1%, 97.8%);
@@ -23,7 +23,7 @@
   --accent-foreground: hsl(0, 0%, 100%);
   --destructive: hsl(0, 62.8%, 30.6%);
   --destructive-foreground: hsl(60, 9.1%, 97.8%);
-  --ring: hsl(25, 95%, 53%);
+  --ring: hsl(213, 94%, 68%);
   --radius: 0.75rem;
 }
 
@@ -38,7 +38,7 @@
   --card-foreground: hsl(60, 9.1%, 97.8%);
   --border: hsl(12, 6.5%, 15.1%);
   --input: hsl(12, 6.5%, 15.1%);
-  --primary: hsl(25, 95%, 53%);
+  --primary: hsl(213, 94%, 68%);
   --primary-foreground: hsl(0, 0%, 0%);
   --secondary: hsl(12, 6.5%, 15.1%);
   --secondary-foreground: hsl(60, 9.1%, 97.8%);
@@ -46,7 +46,7 @@
   --accent-foreground: hsl(0, 0%, 100%);
   --destructive: hsl(0, 62.8%, 30.6%);
   --destructive-foreground: hsl(60, 9.1%, 97.8%);
-  --ring: hsl(25, 95%, 53%);
+  --ring: hsl(213, 94%, 68%);
 }
 
 @layer base {

@@ -41,13 +41,13 @@ export default function Pricing() {
           </Button>
         </div>
         
-        <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border-2 border-orange-400 hover:border-orange-300 transition-all relative">
+        <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border-2 border-blue-400 hover:border-blue-300 transition-all relative">
           <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-            <span className="bg-orange-400 text-black px-4 py-1 rounded-full text-sm font-semibold font-geist">
+            <span className="bg-blue-400 text-black px-4 py-1 rounded-full text-sm font-semibold font-geist">
               Most Popular
             </span>
           </div>
-          <h3 className="text-2xl font-bold text-orange-400 mb-6 font-geist">Premium</h3>
+          <h3 className="text-2xl font-bold text-blue-400 mb-6 font-geist">Premium</h3>
           <div className="mb-6">
             <span className="text-4xl font-bold text-stone-100 font-geist">$6</span>
             <span className="text-stone-300 font-geist">/month or </span>

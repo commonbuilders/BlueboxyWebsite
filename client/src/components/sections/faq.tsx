@@ -50,7 +50,7 @@ export default function FAQ() {
               <CollapsibleTrigger className="w-full p-6 text-left font-medium text-stone-100 hover:bg-stone-900/50 transition-colors flex items-center justify-between rounded-3xl">
                 <span className="font-geist text-lg">{faq.question}</span>
                 <ChevronDown 
-                  className={`transform transition-transform text-orange-400 ${openItems.includes(index) ? 'rotate-180' : ''}`}
+                  className={`transform transition-transform text-blue-400 ${openItems.includes(index) ? 'rotate-180' : ''}`}
                   size={20}
                 />
               </CollapsibleTrigger>

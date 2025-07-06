@@ -28,7 +28,7 @@ export default function Benefits() {
       
       <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
         <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border border-stone-800 hover:border-stone-700 transition-all">
-          <h3 className="text-2xl font-bold text-orange-400 mb-6 font-geist">What you get back:</h3>
+          <h3 className="text-2xl font-bold text-blue-400 mb-6 font-geist">What you get back:</h3>
           <ul className="space-y-4">
             {yourBenefits.map((benefit, index) => (
               <li key={index} className="flex items-start space-x-3">
