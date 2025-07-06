@@ -21,7 +21,7 @@ export default function HowItWorks() {
     <section className="py-20 bg-background dark:bg-background">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-foreground text-center mb-12">Offload the stress with BlueBoxy in 3 simple steps</h2>
+          <h2 className="text-3xl font-bold text-foreground text-center mb-12">Turn good intentions into consistent actions.</h2>
           <div className="grid lg:grid-cols-3 gap-8">
             {steps.map((step, index) => (
               <div key={index} className="text-center">
