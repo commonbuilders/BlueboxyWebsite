@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <div className="flex items-center justify-center space-x-2 mb-8">
-            <Heart className="w-8 h-8 text-orange-400" fill="currentColor" />
+            <Heart className="w-8 h-8 text-blue-400" fill="currentColor" />
             <h3 className="text-3xl font-bold text-stone-100 font-geist">BlueBoxy</h3>
           </div>
           

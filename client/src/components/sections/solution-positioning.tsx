@@ -41,8 +41,8 @@ export default function SolutionPositioning() {
           </ul>
         </div>
         
-        <div className="bg-gradient-to-br from-orange-900/30 to-orange-800/20 backdrop-blur-sm p-8 rounded-3xl border border-orange-400/50 hover:border-orange-300/50 transition-all">
-          <h3 className="text-2xl font-bold text-orange-400 mb-6 font-geist">The BlueBoxy way:</h3>
+        <div className="bg-gradient-to-br from-blue-900/30 to-blue-800/20 backdrop-blur-sm p-8 rounded-3xl border border-blue-400/50 hover:border-blue-300/50 transition-all">
+          <h3 className="text-2xl font-bold text-blue-400 mb-6 font-geist">The BlueBoxy way:</h3>
           <ul className="space-y-4">
             {blueBoxyWayItems.map((item, index) => (
               <li key={index} className="flex items-center space-x-3">
@@ -56,7 +56,7 @@ export default function SolutionPositioning() {
       
       <div className="text-center mt-16">
         <div className="bg-stone-950/50 backdrop-blur-sm inline-block px-8 py-6 rounded-3xl border border-stone-700">
-          <p className="text-2xl font-semibold text-orange-400 font-geist">
+          <p className="text-2xl font-semibold text-blue-400 font-geist">
             We handle the mental load, so you can protect your peace and relationship.
           </p>
         </div>
