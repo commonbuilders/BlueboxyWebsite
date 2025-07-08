@@ -92,9 +92,6 @@ BlueBoxy is a full-stack web application designed to help men manage relationshi
 
 - July 05, 2025: Initial setup with complete BlueBoxy marketing website
 - July 05, 2025: Implemented dark mode theme provider and updated all sections for dark theme compatibility
-- July 08, 2025: Added character illustrations throughout multiple sections (hero, benefits, social proof, how-it-works, final-cta)
-- July 08, 2025: Applied glassmorphism effect to header with backdrop blur and transparency
-- July 08, 2025: Implemented animated gradient border effect in problem-agitation section
 
 ## User Preferences
 
