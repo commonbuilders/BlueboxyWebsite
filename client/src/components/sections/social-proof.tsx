@@ -49,9 +49,9 @@ export default function SocialProof() {
           const nx = x / width - 0.5;
           const ny = y / height - 0.5;
           
-          const wave1 = fastSin(nx * 8 + time * 0.8) * 0.3;
-          const wave2 = fastSin(ny * 6 + time * 0.6) * 0.2;
-          const wave3 = fastSin((nx + ny) * 4 + time * 0.4) * 0.25;
+          const wave1 = fastSin(nx * 6 + time * 0.5) * 0.15;
+          const wave2 = fastSin(ny * 4 + time * 0.3) * 0.1;
+          const wave3 = fastSin((nx + ny) * 3 + time * 0.2) * 0.12;
           
           const combined = wave1 + wave2 + wave3;
           
@@ -111,7 +111,7 @@ export default function SocialProof() {
     <section className="relative py-20 min-h-screen overflow-hidden bg-gradient-to-br from-blue-900 via-purple-900 to-indigo-900">
       <canvas 
         ref={canvasRef}
-        className="absolute inset-0 w-full h-full opacity-30"
+        className="absolute inset-0 w-full h-full opacity-10"
         style={{ zIndex: 0 }}
       />
       <div className="relative z-10 container mx-auto px-4">
