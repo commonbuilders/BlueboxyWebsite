@@ -31,7 +31,7 @@ export default function ProblemAgitation() {
             </CardSticky>
             
             <CardSticky index={2} className="bg-primary text-white p-6 rounded-xl shadow-lg">
-              <p className="text-xl font-semibold">
+              <p className="font-semibold text-[24px]">
                 What if you could be consistently thoughtful WITHOUT the constant mental strain?
               </p>
             </CardSticky>
