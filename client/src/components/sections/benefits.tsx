@@ -76,7 +76,9 @@ export default function Benefits() {
             </svg>
           </div>
         </div>
-        
+        <p className="text-lg text-stone-300 max-w-xl mx-auto font-geist">
+          Your AI wingman is always ready to help you show up as the partner she deserves
+        </p>
       </div>
     </section>
   );
