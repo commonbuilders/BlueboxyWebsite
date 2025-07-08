@@ -10,7 +10,7 @@ export default function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-30 backdrop-blur-xl border-b fade-in visible bg-gray-900/20 border-gray-700/30 shadow-lg shadow-black/10">
+    <header className="sticky top-0 z-30 backdrop-blur-2xl bg-white/10 dark:bg-black/10 border-b border-white/20 dark:border-gray-700/20 shadow-2xl shadow-black/20 fade-in visible supports-[backdrop-filter]:bg-white/5 supports-[backdrop-filter]:dark:bg-black/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
