@@ -51,14 +51,34 @@ export default function Benefits() {
       </div>
       
       <div className="text-center mt-16">
-        <div className="relative inline-block">
-          <img 
-            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-            alt="Happy couple together" 
-            className="rounded-3xl shadow-2xl mx-auto max-w-3xl w-full"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-3xl"></div>
+        <div className="relative w-32 h-32 mx-auto mb-8">
+          <div className="w-full h-full rounded-full border-2 border-blue-400/30 shadow-lg shadow-blue-500/10 bg-gradient-to-br from-blue-500/10 to-purple-600/10 backdrop-blur-sm flex items-center justify-center">
+            <svg width="80" height="80" viewBox="0 0 120 120" className="text-blue-400">
+              {/* Character Head */}
+              <circle cx="60" cy="45" r="25" fill="currentColor" fillOpacity="0.8"/>
+              
+              {/* Character Body */}
+              <rect x="45" y="65" width="30" height="35" rx="15" fill="currentColor" fillOpacity="0.7"/>
+              
+              {/* Character Arms */}
+              <circle cx="35" cy="75" r="8" fill="currentColor" fillOpacity="0.6"/>
+              <circle cx="85" cy="75" r="8" fill="currentColor" fillOpacity="0.6"/>
+              
+              {/* Character Eyes */}
+              <circle cx="53" cy="40" r="3" fill="white"/>
+              <circle cx="67" cy="40" r="3" fill="white"/>
+              
+              {/* Character Smile */}
+              <path d="M 50 50 Q 60 55 70 50" stroke="white" strokeWidth="2" fill="none" strokeLinecap="round"/>
+              
+              {/* Heart Symbol */}
+              <path d="M 60 20 C 55 15, 45 15, 45 25 C 45 35, 60 50, 60 50 C 60 50, 75 35, 75 25 C 75 15, 65 15, 60 20 Z" fill="pink" opacity="0.8"/>
+            </svg>
+          </div>
         </div>
+        <p className="text-lg text-stone-300 max-w-xl mx-auto font-geist">
+          Your AI wingman is always ready to help you show up as the partner she deserves
+        </p>
       </div>
     </section>
   );

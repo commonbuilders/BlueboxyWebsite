@@ -28,7 +28,34 @@ export default function SocialProof() {
     <section className="py-20 bg-muted dark:bg-muted">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-foreground text-center mb-12">Join thousands of men who became her favorite notification</h2>
+          <div className="text-center mb-12">
+            <div className="relative w-24 h-24 mx-auto mb-6">
+              <div className="w-full h-full rounded-full border-2 border-blue-400/30 shadow-lg shadow-blue-500/10 bg-gradient-to-br from-blue-500/10 to-purple-600/10 backdrop-blur-sm flex items-center justify-center">
+                <svg width="60" height="60" viewBox="0 0 120 120" className="text-blue-400">
+                  {/* Character Head */}
+                  <circle cx="60" cy="45" r="25" fill="currentColor" fillOpacity="0.8"/>
+                  
+                  {/* Character Body */}
+                  <rect x="45" y="65" width="30" height="35" rx="15" fill="currentColor" fillOpacity="0.7"/>
+                  
+                  {/* Character Arms */}
+                  <circle cx="35" cy="75" r="8" fill="currentColor" fillOpacity="0.6"/>
+                  <circle cx="85" cy="75" r="8" fill="currentColor" fillOpacity="0.6"/>
+                  
+                  {/* Character Eyes */}
+                  <circle cx="53" cy="40" r="3" fill="white"/>
+                  <circle cx="67" cy="40" r="3" fill="white"/>
+                  
+                  {/* Character Smile */}
+                  <path d="M 50 50 Q 60 55 70 50" stroke="white" strokeWidth="2" fill="none" strokeLinecap="round"/>
+                  
+                  {/* Thumbs Up */}
+                  <ellipse cx="90" cy="45" rx="5" ry="8" fill="gold" opacity="0.8" transform="rotate(20 90 45)"/>
+                </svg>
+              </div>
+            </div>
+            <h2 className="text-3xl font-bold text-foreground text-center">Join thousands of men who became her favorite notification</h2>
+          </div>
           <div className="grid lg:grid-cols-3 gap-8">
             {testimonials.map((testimonial, index) => (
               <div key={index} className="bg-card dark:bg-card p-8 rounded-xl shadow-lg">

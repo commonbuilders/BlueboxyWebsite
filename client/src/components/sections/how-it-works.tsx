@@ -34,11 +34,38 @@ export default function HowItWorks() {
             ))}
           </div>
           <div className="mt-16 text-center">
-            <img 
-              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-              alt="Man using smartphone apps" 
-              className="rounded-2xl shadow-xl mx-auto max-w-2xl w-full"
-            />
+            <div className="relative w-40 h-40 mx-auto">
+              <div className="w-full h-full rounded-full border-3 border-blue-400/40 shadow-xl shadow-blue-500/20 bg-gradient-to-br from-blue-500/15 to-purple-600/15 backdrop-blur-sm flex items-center justify-center">
+                <svg width="100" height="100" viewBox="0 0 120 120" className="text-blue-400">
+                  {/* Character Head */}
+                  <circle cx="60" cy="45" r="25" fill="currentColor" fillOpacity="0.8"/>
+                  
+                  {/* Character Body */}
+                  <rect x="45" y="65" width="30" height="35" rx="15" fill="currentColor" fillOpacity="0.7"/>
+                  
+                  {/* Character Arms */}
+                  <circle cx="35" cy="75" r="8" fill="currentColor" fillOpacity="0.6"/>
+                  <circle cx="85" cy="75" r="8" fill="currentColor" fillOpacity="0.6"/>
+                  
+                  {/* Character Eyes */}
+                  <circle cx="53" cy="40" r="3" fill="white"/>
+                  <circle cx="67" cy="40" r="3" fill="white"/>
+                  
+                  {/* Character Smile */}
+                  <path d="M 50 50 Q 60 55 70 50" stroke="white" strokeWidth="2" fill="none" strokeLinecap="round"/>
+                  
+                  {/* Phone in hand */}
+                  <rect x="82" y="70" width="12" height="18" rx="3" fill="white" opacity="0.9"/>
+                  <rect x="84" y="72" width="8" height="12" rx="1" fill="blue" opacity="0.8"/>
+                  
+                  {/* Checkmark above */}
+                  <path d="M 55 20 L 60 25 L 70 15" stroke="green" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <p className="mt-6 text-lg text-muted-foreground max-w-xl mx-auto">
+              Your AI relationship assistant working 24/7 to help you show up consistently
+            </p>
           </div>
         </div>
       </div>
