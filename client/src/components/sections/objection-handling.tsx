@@ -3,10 +3,10 @@ export default function ObjectionHandling() {
     <section className="py-20 bg-background dark:bg-background">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="font-bold text-foreground mb-8 text-[33px]">
+          <h2 className="text-3xl font-bold text-foreground mb-8">
             "But isn't using an app cheating?"
           </h2>
-          <div className="gradient-border-box relative bg-transparent p-8 rounded-xl backdrop-blur-sm overflow-hidden">
+          <div className="bg-transparent border border-stone-700/30 p-8 rounded-xl backdrop-blur-sm">
             <p className="text-lg text-muted-foreground mb-6">
               Here's the thing: You use a calendar for work meetings. You use GPS instead of memorizing routes. You use spell-check for important emails.
             </p>
