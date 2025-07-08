@@ -136,6 +136,37 @@ export default function Hero() {
           <p className="md:text-2xl max-w-3xl leading-relaxed text-xl text-gray-300 mr-auto mb-12 ml-auto font-geist">Your pocket wingman for real relationships. 
           The AI-powered relationship assistant for men</p>
           
+          {/* Character Image */}
+          <div className="mb-12">
+            <div className="relative w-48 h-48 mx-auto">
+              <div className="w-full h-full rounded-full border-4 border-blue-400/50 shadow-xl shadow-blue-500/20 bg-gradient-to-br from-blue-500/20 to-purple-600/20 backdrop-blur-sm flex items-center justify-center">
+                <svg width="120" height="120" viewBox="0 0 120 120" className="text-blue-400">
+                  {/* Character Head */}
+                  <circle cx="60" cy="45" r="25" fill="currentColor" fillOpacity="0.8"/>
+                  
+                  {/* Character Body */}
+                  <rect x="45" y="65" width="30" height="35" rx="15" fill="currentColor" fillOpacity="0.7"/>
+                  
+                  {/* Character Arms */}
+                  <circle cx="35" cy="75" r="8" fill="currentColor" fillOpacity="0.6"/>
+                  <circle cx="85" cy="75" r="8" fill="currentColor" fillOpacity="0.6"/>
+                  
+                  {/* Character Eyes */}
+                  <circle cx="53" cy="40" r="3" fill="white"/>
+                  <circle cx="67" cy="40" r="3" fill="white"/>
+                  
+                  {/* Character Smile */}
+                  <path d="M 50 50 Q 60 55 70 50" stroke="white" strokeWidth="2" fill="none" strokeLinecap="round"/>
+                  
+                  {/* AI Symbol */}
+                  <circle cx="60" cy="25" r="8" fill="none" stroke="currentColor" strokeWidth="2" strokeDasharray="2,2" opacity="0.8"/>
+                  <circle cx="60" cy="25" r="4" fill="currentColor" opacity="0.9"/>
+                </svg>
+              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-blue-900/20 to-transparent rounded-full"></div>
+            </div>
+          </div>
+
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
             <button 
