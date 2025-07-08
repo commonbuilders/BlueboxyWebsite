@@ -158,32 +158,7 @@ export default function Hero() {
             </div>
           </div>
           
-          {/* Features Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
-            <div className="hover:bg-gray-700/40 transition-all duration-300 text-center bg-gray-800/30 border-gray-700/30 border rounded-xl pt-6 pr-6 pb-6 pl-6 backdrop-blur-sm">
-              <div className="w-12 h-12 flex items-center justify-center bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg mb-4 mx-auto">
-                <MessageCircle className="w-6 h-6 text-white" />
-              </div>
-              <h3 className="text-white font-semibold text-lg mb-2 font-geist">Smart Messages</h3>
-              <p className="text-gray-400 text-sm font-geist">AI-crafted messages that feel authentic and show you care.</p>
-            </div>
-            
-            <div className="bg-gray-800/30 backdrop-blur-sm border border-gray-700/30 rounded-xl p-6 hover:bg-gray-700/40 transition-all duration-300">
-              <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-600 rounded-lg mb-4 flex items-center justify-center mx-auto">
-                <Calendar className="w-6 h-6 text-white" />
-              </div>
-              <h3 className="text-white font-semibold text-lg mb-2 font-geist">Never Forget</h3>
-              <p className="text-gray-400 text-sm font-geist">Intelligent reminders for anniversaries, dates, and special moments.</p>
-            </div>
-            
-            <div className="bg-gray-800/30 backdrop-blur-sm border border-gray-700/30 rounded-xl p-6 hover:bg-gray-700/40 transition-all duration-300">
-              <div className="w-12 h-12 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-lg mb-4 flex items-center justify-center mx-auto">
-                <Heart className="w-6 h-6 text-white" />
-              </div>
-              <h3 className="text-white font-semibold text-lg mb-2 font-geist">Relationship Coach</h3>
-              <p className="text-gray-400 text-sm font-geist">Personalized insights to strengthen your connection every day.</p>
-            </div>
-          </div>
+          
         </div>
       </div>
       
