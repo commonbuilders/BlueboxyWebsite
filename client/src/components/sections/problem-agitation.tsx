@@ -20,7 +20,7 @@ export default function ProblemAgitation() {
           </div>
           <div className="max-w-3xl mx-auto space-y-6 text-lg text-muted-foreground">
             <p className="text-[28px] font-semibold">You love her. You want to show it.</p>
-            <p>But here's what happens: 
+            <p className="text-[22px] font-medium">But here's what happens: 
             You're juggling between work deadlines, finances, and life responsibilities. Adding "relationship manager" to your mental load is burning you out.</p>
             <div className="bg-primary text-white p-6 rounded-xl">
               <p className="text-xl font-semibold">
