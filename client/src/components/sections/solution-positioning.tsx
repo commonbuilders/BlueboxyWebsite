@@ -25,7 +25,6 @@ export default function SolutionPositioning() {
         </h2>
         
       </div>
-      
       <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
         <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border border-red-900/50 hover:border-red-800/50 transition-all">
           <h3 className="text-2xl font-bold text-red-400 mb-6 font-geist">The old way:</h3>
@@ -51,10 +50,9 @@ export default function SolutionPositioning() {
           </ul>
         </div>
       </div>
-      
       <div className="text-center mt-16">
         <div className="bg-stone-950/50 backdrop-blur-sm inline-block px-8 py-6 rounded-3xl border border-stone-700">
-          <p className="text-2xl font-semibold text-blue-400 font-geist">
+          <p className="font-semibold text-blue-400 font-geist text-[28px]">
             We handle the mental load, so you can protect your peace and relationship.
           </p>
         </div>
