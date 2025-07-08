@@ -20,7 +20,7 @@ export default function SolutionPositioning() {
   return (
     <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 fade-in visible">
       <div className="text-center mb-16">
-        <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-stone-100 mb-4 font-geist">
+        <h2 className="text-4xl sm:text-5xl font-semibold tracking-tight text-stone-100 mb-4 font-zttalk">
           From 'he never' to 'he always!'
         </h2>
         
@@ -28,24 +28,24 @@ export default function SolutionPositioning() {
       
       <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
         <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border border-red-900/50 hover:border-red-800/50 transition-all">
-          <h3 className="text-2xl font-bold text-red-400 mb-6 font-geist">The old way:</h3>
+          <h3 className="text-2xl font-bold text-red-400 mb-6 font-zttalk">The old way:</h3>
           <ul className="space-y-4">
             {oldWayItems.map((item, index) => (
               <li key={index} className="flex items-center space-x-3">
                 <X className="text-red-400" size={20} />
-                <span className="text-stone-200 font-geist">{item}</span>
+                <span className="text-stone-200 font-zttalk">{item}</span>
               </li>
             ))}
           </ul>
         </div>
         
         <div className="bg-gradient-to-br from-blue-900/30 to-blue-800/20 backdrop-blur-sm p-8 rounded-3xl border border-blue-400/50 hover:border-blue-300/50 transition-all">
-          <h3 className="text-2xl font-bold text-blue-400 mb-6 font-geist">The BlueBoxy way:</h3>
+          <h3 className="text-2xl font-bold text-blue-400 mb-6 font-zttalk">The BlueBoxy way:</h3>
           <ul className="space-y-4">
             {blueBoxyWayItems.map((item, index) => (
               <li key={index} className="flex items-center space-x-3">
                 <Check className="text-emerald-400" size={20} />
-                <span className="text-stone-100 font-geist">{item}</span>
+                <span className="text-stone-100 font-zttalk">{item}</span>
               </li>
             ))}
           </ul>
