@@ -1,3 +1,5 @@
+import { ContainerScroll, CardSticky } from "@/components/ui/card-sticky";
+
 export default function ProblemAgitation() {
   const problems = [
     "You never plan anything special anymore",
@@ -18,16 +20,22 @@ export default function ProblemAgitation() {
               </div>
             ))}
           </div>
-          <div className="max-w-3xl mx-auto space-y-6 text-lg text-muted-foreground">
-            <p className="text-[28px] font-semibold">You love her. You want to show it.</p>
-            <p className="text-[22px] font-medium">But here's what happens: 
-            You're juggling between work deadlines, finances, and life responsibilities. Adding "relationship manager" to your mental load is burning you out.</p>
-            <div className="bg-primary text-white p-6 rounded-xl">
+          <ContainerScroll className="max-w-3xl mx-auto space-y-6">
+            <CardSticky index={0} className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg border">
+              <p className="text-[28px] font-semibold text-foreground">You love her. You want to show it.</p>
+            </CardSticky>
+            
+            <CardSticky index={1} className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg border">
+              <p className="text-[22px] font-medium text-muted-foreground">But here's what happens: 
+              You're juggling between work deadlines, finances, and life responsibilities. Adding "relationship manager" to your mental load is burning you out.</p>
+            </CardSticky>
+            
+            <CardSticky index={2} className="bg-primary text-white p-6 rounded-xl shadow-lg">
               <p className="text-xl font-semibold">
                 What if you could be consistently thoughtful WITHOUT the constant mental strain?
               </p>
-            </div>
-          </div>
+            </CardSticky>
+          </ContainerScroll>
         </div>
       </div>
     </section>
