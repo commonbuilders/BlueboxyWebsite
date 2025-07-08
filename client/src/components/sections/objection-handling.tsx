@@ -10,7 +10,7 @@ export default function ObjectionHandling() {
             <p className="text-muted-foreground mb-6 text-[20px]">
               Here's the thing: You use a calendar for work meetings. You use GPS instead of memorizing routes. You use spell-check for important emails.
             </p>
-            <p className="text-lg text-muted-foreground mb-6">
+            <p className="text-muted-foreground mb-6 text-[20px]">
               BlueBoxy is just another tool that helps you perform better in an important area of your life.
             </p>
             <p className="text-xl font-semibold text-primary">The thoughtfulness is still yours — we just eliminate the mental work that drains your energy.</p>
