@@ -16,7 +16,7 @@ export default function Header() {
           {/* Logo */}
           <a href="#" className="flex items-center space-x-2 text-xl font-semibold tracking-tight transition-colors text-stone-100 hover:text-blue-400">
             <Heart className="w-6 h-6 text-blue-400" fill="currentColor" />
-            <span className="font-geist">BlueBoxy</span>
+            <span className="font-zttalk">BlueBoxy</span>
           </a>
           
           
@@ -27,7 +27,7 @@ export default function Header() {
               onClick={() => scrollToSection('pricing')}
               className="inline-flex items-center justify-center space-x-2 rounded-xl px-6 py-3 text-sm font-medium transform hover:scale-105 transition-all shadow-lg bg-stone-100 text-black hover:bg-stone-200"
             >
-              <span className="font-geist">Become Unforgettable</span>
+              <span className="font-zttalk">Become Unforgettable</span>
             </Button>
             
             <button id="menuBtn" className="md:hidden p-2 rounded-lg transition-colors hover:bg-stone-900">
@@ -39,10 +39,10 @@ export default function Header() {
         {/* Mobile Nav */}
         <div id="mobileNav" className="hidden md:hidden pb-4 border-t mt-4 pt-4 border-stone-900">
           <nav className="flex flex-col space-y-1">
-            <a href="#home" className="text-sm font-medium py-3 px-3 rounded-lg transition-colors font-geist hover:bg-stone-950">Home</a>
-            <a href="#features" className="text-sm font-medium py-3 px-3 rounded-lg transition-colors font-geist hover:bg-stone-950">Features</a>
-            <a href="#pricing" className="text-sm font-medium py-3 px-3 rounded-lg transition-colors font-geist hover:bg-stone-950">Pricing</a>
-            <a href="#about" className="text-sm font-medium py-3 px-3 rounded-lg transition-colors font-geist hover:bg-stone-950">About</a>
+            <a href="#home" className="text-sm font-medium py-3 px-3 rounded-lg transition-colors font-zttalk hover:bg-stone-950">Home</a>
+            <a href="#features" className="text-sm font-medium py-3 px-3 rounded-lg transition-colors font-zttalk hover:bg-stone-950">Features</a>
+            <a href="#pricing" className="text-sm font-medium py-3 px-3 rounded-lg transition-colors font-zttalk hover:bg-stone-950">Pricing</a>
+            <a href="#about" className="text-sm font-medium py-3 px-3 rounded-lg transition-colors font-zttalk hover:bg-stone-950">About</a>
           </nav>
         </div>
       </div>
