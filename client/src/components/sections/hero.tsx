@@ -122,7 +122,7 @@ export default function Hero() {
       {/* Dark overlay for better text readability */}
       <div className="absolute inset-0 bg-gray-900/40"></div>
       {/* Hero Content */}
-      <div className="relative z-20 flex items-center justify-center min-h-screen px-6">
+      <div className="relative z-20 flex items-center justify-center min-h-screen px-6 mt-[8px] mb-[8px]">
         <div className="max-w-5xl mx-auto text-center">
           
           
@@ -192,7 +192,6 @@ export default function Hero() {
           
         </div>
       </div>
-      
     </section>
   );
 }
