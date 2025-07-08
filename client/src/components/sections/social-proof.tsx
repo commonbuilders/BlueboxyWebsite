@@ -111,7 +111,7 @@ export default function SocialProof() {
     <section className="relative py-20 min-h-screen overflow-hidden bg-gradient-to-br from-blue-900 via-purple-900 to-indigo-900">
       <canvas 
         ref={canvasRef}
-        className="absolute inset-0 w-full h-full"
+        className="absolute inset-0 w-full h-full opacity-30"
         style={{ zIndex: 0 }}
       />
       <div className="relative z-10 container mx-auto px-4">
