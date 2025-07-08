@@ -63,9 +63,7 @@ export default function HowItWorks() {
                 </svg>
               </div>
             </div>
-            <p className="mt-6 text-lg text-muted-foreground max-w-xl mx-auto">
-              Your AI relationship assistant working 24/7 to help you show up consistently
-            </p>
+            
           </div>
         </div>
       </div>
