@@ -119,3 +119,33 @@
     text-wrap: balance;
   }
 }
+
+/* Animated Border Styles */
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.gradient-border-box::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transform-origin: center;
+  width: 120%;
+  height: 120%;
+  background: linear-gradient(0deg, transparent 0%, #3b82f6 40%, #8b5cf6 60%, transparent 100%);
+  animation: rotate 8s linear infinite;
+  border-radius: inherit;
+}
+
+.gradient-border-box {
+  position: relative;
+  border: 1px solid transparent;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(124, 92, 237, 0.1)) padding-box,
+              linear-gradient(135deg, #3b82f6, #8b5cf6, #f97316) border-box;
+}

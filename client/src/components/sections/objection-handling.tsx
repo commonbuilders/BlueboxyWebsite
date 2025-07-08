@@ -6,7 +6,7 @@ export default function ObjectionHandling() {
           <h2 className="font-bold text-foreground mb-8 text-[33px]">
             "But isn't using an app cheating?"
           </h2>
-          <div className="bg-transparent border border-stone-700/30 p-8 rounded-xl backdrop-blur-sm">
+          <div className="gradient-border-box relative bg-transparent p-8 rounded-xl backdrop-blur-sm overflow-hidden">
             <p className="text-lg text-muted-foreground mb-6">
               Here's the thing: You use a calendar for work meetings. You use GPS instead of memorizing routes. You use spell-check for important emails.
             </p>
