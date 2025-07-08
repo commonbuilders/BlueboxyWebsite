@@ -22,7 +22,6 @@ export default function Pricing() {
         </h2>
         
       </div>
-      
       <div className="grid lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
         <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border border-stone-800 hover:border-stone-700 transition-all">
           <h3 className="text-2xl font-bold text-stone-100 mb-6 font-geist">Free Trial</h3>
@@ -41,9 +40,7 @@ export default function Pricing() {
         
         <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border-2 border-blue-400 hover:border-blue-300 transition-all relative">
           <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-            <span className="bg-blue-400 text-black px-4 py-1 rounded-full text-sm font-semibold font-geist">
-              Most Popular
-            </span>
+            <span className="bg-blue-400 text-black px-4 py-1 rounded-full text-sm font-semibold font-geist">Simple Plan</span>
           </div>
           <h3 className="text-2xl font-bold text-blue-400 mb-6 font-geist">Premium</h3>
           <div className="mb-6">
