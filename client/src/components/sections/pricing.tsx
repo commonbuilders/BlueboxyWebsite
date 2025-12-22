@@ -44,7 +44,7 @@ export default function Pricing() {
           </div>
           <h3 className="text-2xl font-bold text-blue-400 mb-6 font-geist">Premium</h3>
           <div className="mb-6">
-            <span className="text-4xl font-bold text-stone-100 font-geist">$6</span>
+            <span className="text-4xl font-bold text-stone-100 font-geist">$3</span>
             <span className="text-stone-300 font-geist">/month or </span>
             <span className="text-3xl font-bold text-stone-100 font-geist">$60</span>
             <span className="text-stone-300 font-geist">/year</span>
