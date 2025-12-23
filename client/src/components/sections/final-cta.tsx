@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 
 export default function FinalCTA() {
   return (
-    <section className="py-20 bg-primary text-white">
+    <section className="py-20 bg-gradient-to-br from-blue-800 via-blue-700 to-blue-600 text-white">
       <div className="container mx-auto px-4 text-center">
         <div className="max-w-4xl mx-auto">
           <div className="relative w-32 h-32 mx-auto mb-8">
