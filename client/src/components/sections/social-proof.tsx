@@ -1,6 +1,85 @@
 import { Star } from "lucide-react";
+import { useEffect, useRef } from "react";
 
 export default function SocialProof() {
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    let width: number, height: number, imageData: ImageData, data: Uint8ClampedArray;
+    const SCALE = 2;
+    
+    function resizeCanvas() {
+      if (!canvas || !ctx) return;
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      width = Math.floor(canvas.width / SCALE);
+      height = Math.floor(canvas.height / SCALE);
+      imageData = ctx.createImageData(width, height);
+      data = imageData.data;
+    }
+
+    function fastSin(x: number) {
+      x = x % (2 * Math.PI);
+      if (x < 0) x += 2 * Math.PI;
+      if (x < Math.PI) {
+        return x < Math.PI / 2 ? 16 * x / Math.PI - 16 * x * x / (Math.PI * Math.PI) :
+               16 * (Math.PI - x) / Math.PI - 16 * (Math.PI - x) * (Math.PI - x) / (Math.PI * Math.PI);
+      } else {
+        x -= Math.PI;
+        return x < Math.PI / 2 ? -(16 * x / Math.PI - 16 * x * x / (Math.PI * Math.PI)) :
+               -(16 * (Math.PI - x) / Math.PI - 16 * (Math.PI - x) * (Math.PI - x) / (Math.PI * Math.PI));
+      }
+    }
+
+    function render() {
+      const time = Date.now() * 0.001;
+      
+      for (let y = 0; y < height; y++) {
+        for (let x = 0; x < width; x++) {
+          const nx = x / width - 0.5;
+          const ny = y / height - 0.5;
+          
+          const wave1 = fastSin(nx * 6 + time * 0.5) * 0.15;
+          const wave2 = fastSin(ny * 4 + time * 0.3) * 0.1;
+          const wave3 = fastSin((nx + ny) * 3 + time * 0.2) * 0.12;
+          
+          const combined = wave1 + wave2 + wave3;
+          
+          const baseColor = Math.abs(combined) * 0.7 + 0.3;
+          
+          const r = Math.floor(baseColor * 30 + combined * 20);
+          const g = Math.floor(baseColor * 100 + combined * 50); 
+          const b = Math.floor(baseColor * 200 + combined * 55);
+          
+          const index = (y * width + x) * 4;
+          data[index] = Math.max(0, Math.min(255, r));
+          data[index + 1] = Math.max(0, Math.min(255, g));
+          data[index + 2] = Math.max(0, Math.min(255, b));
+          data[index + 3] = 255;
+        }
+      }
+      
+      ctx.putImageData(imageData, 0, 0);
+      ctx.drawImage(canvas, 0, 0, width, height, 0, 0, canvas.width, canvas.height);
+      
+      requestAnimationFrame(render);
+    }
+
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+    render();
+
+    return () => {
+      window.removeEventListener('resize', resizeCanvas);
+    };
+  }, []);
+
   const testimonials = [
     {
       quote: "My wife actually asked what changed. I'm more attentive, I remember the small things, and our relationship feels like when we were dating again.",
@@ -25,7 +104,12 @@ export default function SocialProof() {
   );
 
   return (
-    <section className="relative py-20 min-h-screen overflow-hidden bg-gradient-to-br from-blue-800 via-blue-700 to-blue-600">
+    <section className="relative py-20 min-h-screen overflow-hidden">
+      <canvas 
+        ref={canvasRef}
+        className="absolute inset-0 w-full h-full"
+        style={{ zIndex: 0 }}
+      />
       <div className="relative z-10 container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
