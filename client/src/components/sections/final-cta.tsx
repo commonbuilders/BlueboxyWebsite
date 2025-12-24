@@ -41,16 +41,16 @@ export default function FinalCTA() {
           </Button>
           <p className="text-sm opacity-75 mb-8">3 days free • No credit card • Cancel anytime</p>
           
-          <div className="flex justify-center space-x-4 mb-8">
+          <div className="flex justify-center items-center space-x-4 mb-8">
             <img 
               src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" 
               alt="Download on App Store" 
-              className="h-12 cursor-pointer hover:opacity-80 transition-opacity"
+              className="h-10 cursor-pointer hover:opacity-80 transition-opacity"
             />
             <img 
               src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" 
               alt="Get it on Google Play" 
-              className="h-12 cursor-pointer hover:opacity-80 transition-opacity"
+              className="h-[60px] cursor-pointer hover:opacity-80 transition-opacity"
             />
           </div>
         </div>
