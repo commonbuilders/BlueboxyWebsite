@@ -25,7 +25,7 @@ export default function Header() {
           <div className="flex items-center space-x-3">
             <Button 
               onClick={() => scrollToSection('pricing')}
-              className="inline-flex items-center justify-center space-x-2 rounded-xl px-6 py-3 text-sm font-medium transform hover:scale-105 transition-all shadow-lg bg-stone-100 text-black hover:bg-stone-200"
+              className="hidden md:inline-flex items-center justify-center space-x-2 rounded-xl px-6 py-3 text-sm font-medium transform hover:scale-105 transition-all shadow-lg bg-stone-100 text-black hover:bg-stone-200"
             >
               <span className="font-geist">Become Unforgettable</span>
             </Button>
