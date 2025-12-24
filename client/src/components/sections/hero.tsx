@@ -127,7 +127,7 @@ export default function Hero() {
           
           
           {/* Main Heading */}
-          <h1 className="md:text-7xl lg:text-8xl leading-tight text-5xl font-bold text-white tracking-tighter mb-6 pt-4 pb-0 font-geist">
+          <h1 className="md:text-7xl lg:text-8xl leading-tight text-5xl font-bold text-white tracking-tighter mb-6 pt-12 pb-0 font-geist">
             <span className="block">Love Better</span>
             <span className="block bg-clip-text text-transparent bg-gradient-to-br from-blue-400 via-blue-500 to-cyan-500 pb-2" style={{ fontFamily: "'Daniel Black', sans-serif" }}>Think Less</span>
           </h1>
