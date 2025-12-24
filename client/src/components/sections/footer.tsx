@@ -22,7 +22,7 @@ export default function Footer() {
           </div>
           
           <div className="border-t border-stone-800 pt-8">
-            <a href="mailto:contact@blueboxy.com" className="text-stone-400 text-sm font-geist hover:text-stone-300 transition-colors mb-4 inline-block">
+            <a href="/contact" className="text-stone-400 text-sm font-geist hover:text-stone-300 transition-colors mb-4 inline-block" data-testid="link-contact">
               Contact Us
             </a>
             <p className="text-stone-400 text-sm font-geist">
