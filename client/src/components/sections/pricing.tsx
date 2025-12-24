@@ -25,7 +25,9 @@ export default function Pricing() {
       <div className="grid lg:grid-cols-2 gap-8 max-w-4xl mx-auto lg:items-stretch">
         <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border border-stone-800 hover:border-stone-700 transition-all flex flex-col">
           <h3 className="text-2xl font-bold text-stone-100 mb-6 font-geist">Free Trial</h3>
-          <div className="lg:mb-6 lg:h-[52px]"></div>
+          <div className="mb-6 hidden lg:block">
+            <span className="text-2xl font-medium text-stone-300 font-geist">Try it out, no hassle</span>
+          </div>
           <ul className="space-y-4 mb-8 flex-grow">
             {freeTrialFeatures.map((feature, index) => (
               <li key={index} className="flex items-center space-x-3">
