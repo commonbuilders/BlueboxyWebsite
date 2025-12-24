@@ -127,20 +127,20 @@ export default function Hero() {
           
           
           {/* Main Heading */}
-          <h1 className="md:text-7xl lg:text-8xl leading-loose text-5xl font-bold text-white tracking-tighter mb-6 pt-12 pb-0 font-geist">
+          <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-8xl leading-loose font-bold text-white tracking-tighter mb-4 md:mb-6 pt-8 md:pt-12 pb-0 font-geist">
             <span className="block">Love Better</span>
-            <span className="block bg-clip-text text-transparent bg-gradient-to-br from-blue-400 via-blue-500 to-cyan-500 pt-4 pb-4" style={{ fontFamily: "'Daniel Black', sans-serif" }}>Think Less</span>
+            <span className="block bg-clip-text text-transparent bg-gradient-to-br from-blue-400 via-blue-500 to-cyan-500 pt-2 md:pt-4 pb-2 md:pb-4" style={{ fontFamily: "'Daniel Black', sans-serif" }}>Think Less</span>
           </h1>
           
           {/* Subheading */}
-          <p className="md:text-2xl max-w-3xl leading-relaxed text-xl text-gray-300 mr-auto mb-12 ml-auto font-geist">Your pocket wingman for real relationships. 
+          <p className="text-base sm:text-lg md:text-xl lg:text-2xl max-w-3xl leading-relaxed text-gray-300 mx-auto mb-8 md:mb-12 px-4 font-geist">Your pocket wingman for real relationships. 
           The AI-powered relationship assistant for men</p>
           
           {/* Character Image */}
-          <div className="mb-12">
-            <div className="relative w-48 h-48 mx-auto">
+          <div className="mb-8 md:mb-12">
+            <div className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 mx-auto">
               <div className="w-full h-full rounded-full border-4 border-blue-400/50 shadow-xl shadow-blue-500/20 bg-gradient-to-br from-blue-500/20 to-purple-600/20 backdrop-blur-sm flex items-center justify-center">
-                <svg width="120" height="120" viewBox="0 0 120 120" className="text-blue-400">
+                <svg className="w-20 h-20 sm:w-24 sm:h-24 md:w-[120px] md:h-[120px] text-blue-400" viewBox="0 0 120 120">
                   {/* Character Head */}
                   <circle cx="60" cy="45" r="25" fill="currentColor" fillOpacity="0.8"/>
                   
@@ -168,23 +168,23 @@ export default function Hero() {
           </div>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
+          <div className="flex flex-col gap-4 justify-center items-center mb-8 md:mb-16 px-4">
             <button 
               onClick={() => scrollToSection('pricing')}
-              className="transition-all duration-200 transform hover:scale-105 shadow-blue-500/25 font-semibold text-white bg-gradient-to-br from-blue-500 via-blue-600 to-cyan-500 rounded-lg pt-4 pr-8 pb-4 pl-8 shadow-lg font-geist"
+              className="w-full sm:w-auto transition-all duration-200 transform hover:scale-105 shadow-blue-500/25 font-semibold text-white bg-gradient-to-br from-blue-500 via-blue-600 to-cyan-500 rounded-lg py-3 px-6 md:py-4 md:px-8 shadow-lg font-geist text-sm md:text-base"
             >
               Become Unforgettable
             </button>
-            <div className="flex space-x-2">
+            <div className="flex flex-col sm:flex-row gap-2 sm:space-x-2">
               <img 
                 src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" 
                 alt="Download on App Store" 
-                className="h-12 cursor-pointer hover:opacity-80 transition-opacity"
+                className="h-10 md:h-12 cursor-pointer hover:opacity-80 transition-opacity"
               />
               <img 
                 src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" 
                 alt="Get it on Google Play" 
-                className="h-12 cursor-pointer hover:opacity-80 transition-opacity"
+                className="h-10 md:h-12 cursor-pointer hover:opacity-80 transition-opacity"
               />
             </div>
           </div>
