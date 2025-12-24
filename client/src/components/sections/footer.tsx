@@ -12,11 +12,11 @@ export default function Footer() {
           
           <div className="grid md:grid-cols-2 gap-8 mb-12 max-w-2xl mx-auto">
             <div className="flex items-center justify-center space-x-3 p-4 rounded-2xl bg-stone-950/50 border border-stone-800">
-              <Lock className="text-emerald-400" size={20} />
+              <Lock className="text-blue-400" size={20} />
               <span className="text-stone-200 font-geist">Your data is encrypted and never shared</span>
             </div>
             <div className="flex items-center justify-center space-x-3 p-4 rounded-2xl bg-stone-950/50 border border-stone-800">
-              <MessageCircle className="text-emerald-400" size={20} />
+              <MessageCircle className="text-blue-400" size={20} />
               <span className="text-stone-200 font-geist">24/7 support from real humans</span>
             </div>
           </div>
