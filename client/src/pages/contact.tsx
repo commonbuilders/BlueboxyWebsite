@@ -17,7 +17,7 @@ import {
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import logoImage from "../../favicon.ico";
+import logoImage from "@assets/fade_1766566246366.png";
 
 export default function ContactPage() {
   const { toast } = useToast();
