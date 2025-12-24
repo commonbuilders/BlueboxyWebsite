@@ -1,5 +1,6 @@
-import { Heart, Menu } from "lucide-react";
+import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoImage from "@assets/gradient_1766559542407.png";
 
 export default function Header() {
   const scrollToSection = (sectionId: string) => {
@@ -14,9 +15,8 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="#" className="flex items-center space-x-2 text-xl font-semibold tracking-tight transition-colors text-stone-100 hover:text-blue-400">
-            <Heart className="w-6 h-6 text-blue-400" fill="currentColor" />
-            <span className="font-geist">BlueBoxy</span>
+          <a href="#" className="flex items-center transition-opacity hover:opacity-80">
+            <img src={logoImage} alt="BlueBoxy" className="h-8" />
           </a>
           
           
