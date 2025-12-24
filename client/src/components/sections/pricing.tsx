@@ -22,10 +22,11 @@ export default function Pricing() {
         </h2>
         
       </div>
-      <div className="grid lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
-        <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border border-stone-800 hover:border-stone-700 transition-all">
+      <div className="grid lg:grid-cols-2 gap-8 max-w-4xl mx-auto lg:items-stretch">
+        <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border border-stone-800 hover:border-stone-700 transition-all flex flex-col">
           <h3 className="text-2xl font-bold text-stone-100 mb-6 font-geist">Free Trial</h3>
-          <ul className="space-y-4 mb-8">
+          <div className="lg:mb-6 lg:h-[52px]"></div>
+          <ul className="space-y-4 mb-8 flex-grow">
             {freeTrialFeatures.map((feature, index) => (
               <li key={index} className="flex items-center space-x-3">
                 <Check className="text-emerald-400" size={20} />
@@ -33,12 +34,12 @@ export default function Pricing() {
               </li>
             ))}
           </ul>
-          <Button className="w-full inline-flex items-center justify-center rounded-xl px-8 py-4 text-sm font-medium transition-all border border-stone-700 text-stone-300 hover:border-stone-600 hover:bg-stone-950">
+          <Button className="w-full inline-flex items-center justify-center rounded-xl px-8 py-4 text-sm font-medium transition-all border border-stone-700 text-stone-300 hover:border-stone-600 hover:bg-stone-950 mt-auto">
             <span className="font-geist">Start Free Trial</span>
           </Button>
         </div>
         
-        <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border-2 border-blue-400 hover:border-blue-300 transition-all relative">
+        <div className="bg-stone-950/50 backdrop-blur-sm p-8 rounded-3xl border-2 border-blue-400 hover:border-blue-300 transition-all relative flex flex-col">
           <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
             <span className="bg-blue-400 text-black px-4 py-1 rounded-full text-sm font-semibold font-geist">Simple Plan</span>
           </div>
@@ -50,7 +51,7 @@ export default function Pricing() {
             <span className="text-stone-300 font-geist">/year</span>
             <span className="text-emerald-400 font-medium font-geist"> (save 16%)</span>
           </div>
-          <ul className="space-y-4 mb-8">
+          <ul className="space-y-4 mb-8 flex-grow">
             {premiumFeatures.map((feature, index) => (
               <li key={index} className="flex items-center space-x-3">
                 <Check className="text-emerald-400" size={20} />
@@ -58,7 +59,7 @@ export default function Pricing() {
               </li>
             ))}
           </ul>
-          <Button className="w-full inline-flex items-center justify-center rounded-xl px-8 py-4 text-sm font-medium transform hover:scale-105 transition-all shadow-lg bg-stone-100 text-black hover:bg-stone-200">
+          <Button className="w-full inline-flex items-center justify-center rounded-xl px-8 py-4 text-sm font-medium transform hover:scale-105 transition-all shadow-lg bg-stone-100 text-black hover:bg-stone-200 mt-auto">
             <span className="font-geist">Start Free Trial — No Credit Card Required</span>
           </Button>
         </div>
