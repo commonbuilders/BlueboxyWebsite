@@ -133,7 +133,7 @@ export default function Hero() {
           </h1>
           
           {/* Subheading */}
-          <p className="text-base sm:text-lg md:text-xl lg:text-2xl max-w-3xl leading-relaxed text-gray-300 mx-auto mb-8 md:mb-12 px-4 font-geist">Your pocket wingman for real relationships. 
+          <p className="sm:text-lg md:text-xl lg:text-2xl max-w-3xl text-gray-300 mx-auto mb-8 md:mb-12 px-4 font-geist text-[22px]">Your pocket wingman for real relationships. 
           The AI-powered relationship assistant for men</p>
           
           {/* Character Image */}
